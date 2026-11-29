@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "E:\\My Project\\Desktop development\\Apps\\AttendanceManagementSystem\\AttendanceManagementSystem\\AttendanceManagementSystem\\AttendanceManagementSystem.csproj": {}
+    "E:\\Projects\\Desktop\\Apps\\AttendanceManagementSystem\\AttendanceManagementSystem\\AttendanceManagementSystem\\AttendanceManagementSystem.csproj": {}
   },
   "projects": {
-    "E:\\My Project\\Desktop development\\Apps\\AttendanceManagementSystem\\AttendanceManagementSystem\\AttendanceManagementSystem\\AttendanceManagementSystem.csproj": {
+    "E:\\Projects\\Desktop\\Apps\\AttendanceManagementSystem\\AttendanceManagementSystem\\AttendanceManagementSystem\\AttendanceManagementSystem.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\My Project\\Desktop development\\Apps\\AttendanceManagementSystem\\AttendanceManagementSystem\\AttendanceManagementSystem\\AttendanceManagementSystem.csproj",
+        "projectUniqueName": "E:\\Projects\\Desktop\\Apps\\AttendanceManagementSystem\\AttendanceManagementSystem\\AttendanceManagementSystem\\AttendanceManagementSystem.csproj",
         "projectName": "AttendanceManagementSystem",
-        "projectPath": "E:\\My Project\\Desktop development\\Apps\\AttendanceManagementSystem\\AttendanceManagementSystem\\AttendanceManagementSystem\\AttendanceManagementSystem.csproj",
+        "projectPath": "E:\\Projects\\Desktop\\Apps\\AttendanceManagementSystem\\AttendanceManagementSystem\\AttendanceManagementSystem\\AttendanceManagementSystem.csproj",
         "packagesPath": "C:\\Users\\hedai\\.nuget\\packages\\",
-        "outputPath": "E:\\My Project\\Desktop development\\Apps\\AttendanceManagementSystem\\AttendanceManagementSystem\\AttendanceManagementSystem\\obj\\",
+        "outputPath": "E:\\Projects\\Desktop\\Apps\\AttendanceManagementSystem\\AttendanceManagementSystem\\AttendanceManagementSystem\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

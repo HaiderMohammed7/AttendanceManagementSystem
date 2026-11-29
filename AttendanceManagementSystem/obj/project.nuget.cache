@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "GgCJ5irqZqw=",
+  "dgSpecHash": "sgXNhvu/KJg=",
   "success": true,
-  "projectFilePath": "E:\\My Project\\Desktop development\\Apps\\AttendanceManagementSystem\\AttendanceManagementSystem\\AttendanceManagementSystem\\AttendanceManagementSystem.csproj",
+  "projectFilePath": "E:\\Projects\\Desktop\\Apps\\AttendanceManagementSystem\\AttendanceManagementSystem\\AttendanceManagementSystem\\AttendanceManagementSystem.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\hedai\\.nuget\\packages\\azure.core\\1.47.1\\azure.core.1.47.1.nupkg.sha512",
     "C:\\Users\\hedai\\.nuget\\packages\\azure.identity\\1.14.2\\azure.identity.1.14.2.nupkg.sha512",
